@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WCAG Contrast Checker - Color Accessibility Tool with APCA</title>
+  <meta name="description" content="Check color contrast accessibility on any webpage with one click. WCAG 2.x and APCA support included.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+  <div class="max-w-2xl mx-auto px-6 py-12">
+
+    <!-- Hero -->
+    <div class="text-center mb-12">
+      <!-- Icon SVG inline -->
+      <div class="w-20 h-20 mx-auto mb-6">
+        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="8" width="52" height="112" rx="12" fill="#1a1a1a"/>
+          <rect x="68" y="8" width="52" height="112" rx="12" fill="#f0f0f0"/>
+          <rect x="8" y="8" width="112" height="112" rx="12" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+          <path d="M 30 64 L 48 82 L 88 42" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#left)"/>
+          <path d="M 30 64 L 48 82 L 88 42" fill="none" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#right)"/>
+          <defs>
+            <clipPath id="left"><rect x="8" y="8" width="52" height="112"/></clipPath>
+            <clipPath id="right"><rect x="68" y="8" width="52" height="112"/></clipPath>
+          </defs>
+        </svg>
+      </div>
+      <h1 class="text-3xl font-bold text-gray-900 mb-3">
+        WCAG Contrast Checker
+      </h1>
+      <p class="text-lg text-gray-500 max-w-md mx-auto">
+        Check color contrast accessibility on any webpage with one click. WCAG 2.x and APCA support included.
+      </p>
+    </div>
+
+    <!-- Install CTA -->
+    <div class="text-center mb-12">
+      <a href="https://chrome.google.com/webstore/detail/ckodjebjkmjlnjlhmnhcmimgkkmkcipk"
+         class="inline-flex items-center justify-center px-8 py-4 bg-gray-900 text-white font-semibold rounded-xl hover:bg-gray-800 transition-colors text-lg">
+        Install from Chrome Web Store
+      </a>
+      <p class="mt-3 text-sm text-gray-400">Free, no account required</p>
+    </div>
+
+    <!-- Features -->
+    <div class="grid gap-4 mb-12">
+      <div class="bg-white rounded-xl border border-gray-200 p-5 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-lg bg-emerald-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 mb-1">WCAG 2.x Compliance</h3>
+          <p class="text-sm text-gray-500">Instantly see AA and AAA compliance with clear pass/fail indicators</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 p-5 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 mb-1">APCA Algorithm</h3>
+          <p class="text-sm text-gray-500">Future-proof your designs with WCAG 3.0 draft support</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 p-5 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 mb-1">Fix Suggestions</h3>
+          <p class="text-sm text-gray-500">Get recommended colors that pass accessibility standards</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 p-5 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-lg bg-purple-50 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 mb-1">One-Click Scanning</h3>
+          <p class="text-sm text-gray-500">Scan entire page automatically, highlight and navigate to issues</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- How to use -->
+    <div class="bg-white rounded-xl border border-gray-200 p-6 mb-12">
+      <h2 class="text-sm font-semibold text-gray-900 uppercase tracking-wide mb-4">How to Use</h2>
+      <div class="space-y-4">
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-gray-900 text-white flex items-center justify-center text-sm font-semibold flex-shrink-0">1</div>
+          <p class="text-gray-700">Navigate to any webpage you want to check</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-gray-900 text-white flex items-center justify-center text-sm font-semibold flex-shrink-0">2</div>
+          <p class="text-gray-700">Click the extension icon in your toolbar</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-gray-900 text-white flex items-center justify-center text-sm font-semibold flex-shrink-0">3</div>
+          <p class="text-gray-700">Review contrast issues and apply suggested fixes</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="pt-6 border-t border-gray-200 text-center text-sm text-gray-400">
+      <a href="privacy.html" class="text-gray-500 hover:text-gray-700 hover:underline">Privacy Policy</a>
+      <span class="mx-2">·</span>
+      <a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html" target="_blank" class="text-gray-500 hover:text-gray-700 hover:underline">Learn about WCAG</a>
+      <span class="mx-2">·</span>
+      <a href="https://www.myndex.com/APCA/" target="_blank" class="text-gray-500 hover:text-gray-700 hover:underline">About APCA</a>
+    </div>
+  </div>
+</body>
+</html>
